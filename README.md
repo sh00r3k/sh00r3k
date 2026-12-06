@@ -33,3 +33,8 @@ Senior Backend & AI Infrastructure Engineer working in C#, Go and Python. I buil
 ### Archived / reference monoliths
 
 Earlier multi-package application monoliths kept as architecture references rather than installable tools: [Specker](https://github.com/sh00r3k/specker) (14-package agent orchestration workspace), [Agent Bakery](https://github.com/sh00r3k/agent-bakery) (shared runtime components) and [UltraHelpdesk](https://github.com/sh00r3k/ultrahelpdesk) (support workflow suite), alongside two smaller prototypes: [voice-agent](https://github.com/sh00r3k/voice-agent) and [ai-signal-digest](https://github.com/sh00r3k/ai-signal-digest).
+
+## Selected Upstream Contributions
+
+- Added contract interaction to TonVL. [Merged pull request #1](https://github.com/sch1z0o/TonVL/pull/1)
+- Added caching to the TonVL rank endpoint. [Merged pull request #11](https://github.com/sch1z0o/TonVL/pull/11)
