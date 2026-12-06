@@ -1,8 +1,10 @@
-### Alexandr Petrushin
+# Alexandr Petrushin
 
-*Senior Backend & AI Infrastructure Engineer · C# / .NET, Go, TypeScript, Python*
+[sh00r3k@gmail.com](mailto:sh00r3k@gmail.com) · [Telegram @sh00r3k](https://t.me/sh00r3k) · [openpromt.com](https://openpromt.com)
 
-Designing distributed backend systems, deterministic air-gapped RLVR environments (`Harbor 1.3`), contamination-free container verifiers, and sandboxed multi-agent infrastructure. Focused on concurrency safety, storage and caching internals, transactional reliability, and reproducible coding-agent evaluation.
+Available for remote B2B contracts · Vietnam (UTC+7) · Deel / Payoneer / USDC
+
+Senior Backend & AI Infrastructure Engineer working in C#, Go and Python. I build payment workers that can resume after a crash and offline benchmarks that score a coding agent against the same verifier as a reference repair.
 
 ### RLVR Environments & Agent Evaluation
 
